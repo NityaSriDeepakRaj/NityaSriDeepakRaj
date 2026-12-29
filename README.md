@@ -19,7 +19,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science Engineering student at **Bangalore Institute of Technology**
-- 💼 Software Developer Intern at **Fidelity Investments**
+- 💼 Upcoming Software Developer Intern at **Fidelity Investments**
 - 💡 Interested in Software Development, AI, and building impactful products
 - 🌱 Exploring Machine Learning, System Design, and Generative AI
 - 🏆 Hackathon enthusiast and open-source contributor
