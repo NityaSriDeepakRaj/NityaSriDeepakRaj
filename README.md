@@ -38,6 +38,9 @@ A privacy-first mental wellness platform built around empathy, emotional underst
 ### 3. NestWise
 An AI-powered behavioral intelligence concept for fintech, focused on understanding user interaction intent and improving engagement.
 
+### 4. Jobplexity
+An AI-powered job and career platform designed to simplify the job search process and improve the way candidates discover and manage opportunities.
+
 ---
 
 ## 🛠️ Tech Stack
